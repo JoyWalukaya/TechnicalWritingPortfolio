@@ -30,9 +30,9 @@ Hi 👋 I'm <b>Joy Walukaya</b>, a Computer Science student at Dedan Kimathi Uni
 
 | Type | Document | What it covers |
 | :--: | :-- | :-- |
-| 📗 API Docs | [Matatu Fare Prediction API](api-docs/matatu-fare-api.md) | Reference docs for a live machine learning API that predicts Nairobi matatu fares |
+| 📗 API Docs | [Matatu Fare Prediction API](api-docs/matatu-fare-api.md) | Predicting Nairobi matatu fares from route, time and traffic through a live machine learning REST API |
 | 📘 Guide | [How to Set Up a Python Virtual Environment](guides/how-to-set-up-a-python-virtual-environment.md) | Creating and using an isolated Python environment |
-| 📗 API Docs | Get a Post (JSONPlaceholder): [written reference](api-docs/get-a-post-jsonplaceholder-api.md) · [OpenAPI spec](api-docs/jsonplaceholder-posts-openapi.yaml) | The same REST endpoint documented two ways, as a readable prose reference and as an OpenAPI 3.0 model |
+| 📗 API Docs | Get a Post (JSONPlaceholder): [written reference](api-docs/get-a-post-jsonplaceholder-api.md) · [OpenAPI spec](api-docs/jsonplaceholder-posts-openapi.yaml) | Fetching a single blog post by its ID from the JSONPlaceholder REST API, documented two ways: a prose reference and an OpenAPI 3.0 spec |
 
 
 ###
