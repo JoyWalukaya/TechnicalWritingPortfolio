@@ -2,6 +2,11 @@
 
 A REST API that predicts matatu fares in Nairobi from trip details, powered by a machine learning model. Send a trip as JSON and receive an estimated fare in Kenyan shillings.
 
+## Try it live
+
+- **Web app:** [joywalukaya.github.io/Nairobi-matatu-fare-prediction](https://joywalukaya.github.io/Nairobi-matatu-fare-prediction/) — pick a trip and get a fare in the browser.
+- **Interactive API docs:** [the Swagger page](https://nairobi-matatu-fare-prediction.onrender.com/docs) — call the API directly from your browser, no code needed. Open `/predict`, click **Try it out**, edit the trip, and run it.
+
 ## Base URL
 
 ```
